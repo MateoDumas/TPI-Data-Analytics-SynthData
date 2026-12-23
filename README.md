@@ -1,6 +1,8 @@
-# TPI Data Analytics - SynthData Pasantía
+# TPI Data Analytics - SynthData
 
-Este repositorio contiene el desarrollo del Trabajo Práctico Integrador para la pasantía en **SynthData**. El proyecto se enfoca en el análisis, limpieza y transformación de datos utilizando Python y Pandas.
+Este repositorio contiene el Trabajo Práctico Integrador del curso **Data Analytics con Python** de Talento Tech. El proyecto se enfoca en el análisis, limpieza y transformación de datos utilizando Python y Pandas.
+
+> **Nota:** la consigna del curso simulaba una pasantía en SynthData. Es un ejercicio académico, no una experiencia laboral.
 
 ## 🚀 Objetivo
 Demostrar habilidades en la manipulación de datos, desde la recopilación inicial hasta la integración de múltiples fuentes para la obtención de hallazgos comerciales.
