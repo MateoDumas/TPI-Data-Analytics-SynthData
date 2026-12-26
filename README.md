@@ -4,6 +4,8 @@ Este repositorio contiene el Trabajo Práctico Integrador del curso **Data Analy
 
 > **Nota:** la consigna del curso simulaba una pasantía en SynthData. Es un ejercicio académico, no una experiencia laboral.
 
+![Notebook con el ranking de productos y los ingresos por categoría](docs/notebook.png)
+
 ## 🚀 Objetivo
 Demostrar habilidades en la manipulación de datos, desde la recopilación inicial hasta la integración de múltiples fuentes para la obtención de hallazgos comerciales.
 
